@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Tanuj Ahuja Standing for GSG Treasurer</title>
+  <desc id="desc">Campaign social preview with maroon background and gold campaign badge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#68101f" />
+      <stop offset="50%" stop-color="#7b1226" />
+      <stop offset="100%" stop-color="#a22c42" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#f2ca86" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#f2ca86" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="badge" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2ca86" />
+      <stop offset="100%" stop-color="#b88436" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="40" fill="url(#bg)" />
+  <circle cx="180" cy="110" r="220" fill="url(#glow)" />
+  <circle cx="1110" cy="540" r="240" fill="url(#glow)" />
+  <rect x="70" y="70" width="1060" height="490" rx="32" fill="none" stroke="#fff8f4" stroke-opacity="0.18" />
+  <circle cx="180" cy="315" r="95" fill="url(#badge)" />
+  <text
+    x="180"
+    y="338"
+    text-anchor="middle"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="86"
+    font-weight="700"
+    fill="#4f0a17"
+  >
+    TA
+  </text>
+  <text
+    x="320"
+    y="180"
+    font-family="'Manrope', 'Avenir Next', sans-serif"
+    font-size="28"
+    font-weight="800"
+    letter-spacing="7"
+    fill="#f8e7dd"
+  >
+    UMASS AMHERST GSG TREASURER
+  </text>
+  <text
+    x="320"
+    y="308"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="86"
+    font-weight="600"
+    fill="#fff7f0"
+  >
+    Tanuj Ahuja
+  </text>
+  <text
+    x="320"
+    y="388"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="62"
+    font-weight="600"
+    fill="#f2ca86"
+  >
+    Stewardship you can see.
+  </text>
+  <text
+    x="320"
+    y="456"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="62"
+    font-weight="600"
+    fill="#f2ca86"
+  >
+    Funding you can feel.
+  </text>
+  <text
+    x="320"
+    y="532"
+    font-family="'Manrope', 'Avenir Next', sans-serif"
+    font-size="30"
+    font-weight="700"
+    fill="#f8e7dd"
+  >
+    Transparent. Responsible. Reliable.
+  </text>
+</svg>
